@@ -1,0 +1,17 @@
+tensorflow
+keras
+numpy
+pandas
+matplotlib
+seaborn
+opencv-python
+scikit-learn
+nibabel
+SimpleITK
+patchify
+scikit-image
+monai
+segmentation-models-3D
+classification-models-3D
+efficientnet-3D
+tf-explain
